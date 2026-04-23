@@ -34,6 +34,6 @@
 #define OPENAI_LLM_MODEL "gpt-4o-mini"
 
 // OpenAI TTS settings
-#define OPENAI_API_KEY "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"
+#define OPENAI_API_KEY ""
 #define OPENAI_TTS_MODEL "tts-1"
 #define OPENAI_TTS_VOICE "alloy"   // alloy, echo, fable, onyx, nova, shimmer
